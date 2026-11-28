@@ -1,4 +1,5 @@
 const books=[
+ {"t": "I Receive Journal", "s": "i-receive-journal", "img": "covers/i-receive-journal.jpg", "p": "Literature Chronicle", "u": "https://literaturechronicle.com/product/i-receive-journal/"},
  {"t": "Gratitude Journal", "s": "gratitude-journal", "img": "covers/gratitude-journal.jpg", "p": "White Falcon Publishing", "u": "https://store.whitefalconpublishing.com/collections/latest-books/products/gratitude-journal"},
  {"t": "My Diary of Dreams", "s": "my-diary-of-dreams", "img": "covers/my-diary-of-dreams.jpg", "p": "White Falcon Publishing", "u": "https://store.whitefalconpublishing.com/products/my-diary-of-dreams"},
  {"t": "It Works", "s": "it-works", "img": "covers/it-works.jpg", "p": "Literature Chronicle", "u": "https://literaturechronicle.com/product/it-works/"},

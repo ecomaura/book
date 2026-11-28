@@ -58,3 +58,9 @@ html{scroll-behavior:smooth}
 .ic.ig{background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888)}
 .ic.wa{background:#25a55a}
 .ic.yt{background:#ff0000}
+
+.about .sub{font-family:'Playfair Display',serif;font-size:1.5rem;margin:34px 0 14px}
+.about .shout{font-weight:600;color:var(--accent);letter-spacing:.02em}
+.about .mantra{font-weight:500}
+.about .prayer{border-left:3px solid var(--accent);padding-left:20px;margin-bottom:18px}
+.about .sign{margin-top:6px}
